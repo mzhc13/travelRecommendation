@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Travel Recommendation</title>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">
+            <h2>Travel Mountain</h2>
+        </div>
+
+        <div class="nav-links">
+            <a href="travel_recommendation.html">Home</a>
+            <a href="about_us.html">About Us</a>
+            <a href="contact_us.html">Contact Us</a>
+        </div>
+
+        <div class="search-container">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Enter a destination or keyword"
+            >
+            <button type="button" id="searchButton">Search</button>
+            <button type="button" id="resetButton">Clear</button>
+        </div>
+    </nav>
+
+    <main>
+
+        <div class="social-media">
+            <a href="https://www.facebook.com/" target="_blank">Facebook</a>
+            <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+            <a href="https://twitter.com/" target="_blank">Twitter</a>
+            <a href="https://www.youtube.com/" target="_blank">YouTube</a>
+        </div>
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>EXPLORE<br>THE WORLD</h1>
+                <p>
+                    Discover amazing destinations, explore different cultures
+                    and find your next adventure with TravelBloom.
+                    Let us help you turn your travel dreams into reality!
+                </p>
+                <button type="button" id="bookNowButton">Book Now</button>
+            </div>
+        
+            <div id="recommendationResults" class="recommendation-results">
+                <h2>Discover your next destination</h2>
+                <div id="resultsContainer" class="results-grid"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="travel_recommendation.js"></script>
+
+</body>
+</html>

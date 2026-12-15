@@ -1,0 +1,82 @@
+
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Switzerland",
+        "cities": [
+          {
+            "name": "Zermatt, Switzerland",
+            "imageUrl": "images/zermatt.jpg",
+            "description": "A picturesque alpine village at the foot of the Matterhorn, famous for its mountain scenery, skiing and hiking trails."
+          },
+          {
+            "name": "Interlaken, Switzerland",
+            "imageUrl": "images/interlaken.jpg",
+            "description": "A stunning destination between two lakes, surrounded by the Swiss Alps and offering unforgettable outdoor adventures."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Norway",
+        "cities": [
+          {
+            "name": "Bergen, Norway",
+            "imageUrl": "images/bergen.jpg",
+            "description": "A colourful coastal city surrounded by seven mountains, known for its scenic fjords and charming historic harbour."
+          },
+          {
+            "name": "Tromsø, Norway",
+            "imageUrl": "images/tromso.jpg",
+            "description": "A beautiful Arctic destination offering spectacular northern lights, dramatic mountain landscapes and unforgettable winter experiences."
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "New Zealand",
+        "cities": [
+          {
+            "name": "Queenstown, New Zealand",
+            "imageUrl": "images/queenstown.jpg",
+            "description": "An adventure capital surrounded by the Southern Alps, known for its beautiful lakes, hiking trails and dramatic scenery."
+          },
+          {
+            "name": "Wanaka, New Zealand",
+            "imageUrl": "images/wanaka.jpg",
+            "description": "A peaceful lakeside town with breathtaking mountain views, alpine walks and a relaxed atmosphere."
+          }
+        ]
+      }
+    ],
+    "temples": [
+      {
+        "id": 1,
+        "name": "Paro Taktsang, Bhutan",
+        "imageUrl": "images/paro-taktsang.jpg",
+        "description": "Known as the Tiger's Nest Monastery, this remarkable Buddhist temple complex clings to a cliff high above the Paro Valley."
+      },
+      {
+        "id": 2,
+        "name": "Kiyomizu-dera, Japan",
+        "imageUrl": "images/kiyomizu-dera.jpg",
+        "description": "A historic Buddhist temple in Kyoto, celebrated for its wooden terrace overlooking the surrounding hills and beautiful seasonal landscapes."
+      }
+    ],
+    "beaches": [
+      {
+        "id": 1,
+        "name": "Lofoten Islands, Norway",
+        "imageUrl": "images/lofoten.jpg",
+        "description": "A spectacular Arctic coastline where dramatic mountains rise above white sandy beaches and crystal-clear waters."
+      },
+      {
+        "id": 2,
+        "name": "Lake Tekapo, New Zealand",
+        "imageUrl": "images/lake-tekapo.jpg",
+        "description": "A breathtaking turquoise alpine lake surrounded by mountains, famous for its peaceful scenery and incredible night skies."
+      }
+    ]
+  }
+  
