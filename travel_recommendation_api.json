@@ -65,18 +65,18 @@
       }
     ],
     "beaches": [
-      {
-        "id": 1,
-        "name": "Lofoten Islands, Norway",
-        "imageUrl": "images/lofoten.jpg",
-        "description": "A spectacular Arctic coastline where dramatic mountains rise above white sandy beaches and crystal-clear waters."
-      },
-      {
-        "id": 2,
-        "name": "Lake Tekapo, New Zealand",
-        "imageUrl": "images/lake-tekapo.jpg",
-        "description": "A breathtaking turquoise alpine lake surrounded by mountains, famous for its peaceful scenery and incredible night skies."
-      }
-    ]
+  {
+    "id": 1,
+    "name": "Bora Bora, French Polynesia",
+    "imageUrl": "images/bora-bora.jpg",
+    "description": "A tropical paradise with white sandy beaches, turquoise lagoons and overwater bungalows, perfect for swimming and snorkelling."
+  },
+  {
+    "id": 2,
+    "name": "Copacabana Beach, Brazil",
+    "imageUrl": "images/copacabana.jpg",
+    "description": "A famous golden sand beach in Rio de Janeiro, known for its lively promenade, warm sea and beach sports."
+  }
+]
   }
   
